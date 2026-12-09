@@ -24,7 +24,7 @@
   <title> is the name displayed in the browser tab.
   It does not normally appear on the webpage itself.
   -->
-  <title>Code as Nature · Fall 2026</title>
+  <title>Lieyang Yan · Fall 2026</title>
 
   <!--
   <link> connects this HTML page to another file.
@@ -50,16 +50,24 @@
        It often contains a title, logo, description,
        or navigation.
   ======================================== -->
+<header class="home-header">
 
-  <header>
+  <div class="header-text">
 
-    <!-- <h1> is the main heading of the page -->
-    <h1>Code as Nature Fall 2026</h1>
+    <h1>Lieyang Yan</h1>
 
-    <!-- <h2> is a secondary heading -->
-    <h2>✰ Naomi's class archive ✰</h2>
+    <h2>🌞 🌞</h2>
 
-  </header>
+    <p class="header-description">
+    Code as Nature · Fall 2026
+
+    </p>
+
+  </div>
+
+  <div id="flower-container"></div>
+
+</header>
 
 
   <!-- ========================================
@@ -140,28 +148,25 @@
 
       <a href="week2/index.html" class="week">
 
-        <!--
-        <img> places an image on the webpage.
+  <video
 
-        src tells the browser WHERE to find the image.
+    class="week-preview"
 
-        Here:
-        images/week2.jpg
+    src="week2/week2.mp4"
 
-        means:
-        1. enter the "images" folder
-        2. find the file "week2.jpg"
+    autoplay
 
-        alt provides a text description of the image.
-        It is used by screen readers for accessibility
-        and can appear if the image cannot be loaded.
-        -->
+    muted
 
-        <img src="images/week2.jpg" alt="Week 2">
+    loop
 
-        <h2>Week 2</h2>
+    playsinline>
 
-      </a>
+  </video>
+
+  <h2>Week 2</h2>
+
+</a>
 
 
       <!-- ========================================
@@ -170,24 +175,40 @@
 
       <a href="week3/index.html" class="week">
 
-        <img src="images/week3.jpg" alt="Week 3">
+  <img
 
-        <h2>Week 3</h2>
+src="week3/week3.png"
 
-      </a>
+    class="week-preview"
+
+    alt="Week 3"
+
+  >
+
+  <h2>Week 3</h2>
+
+</a>
 
 
       <!-- ========================================
            WEEK 4
       ======================================== -->
 
-      <a href="week4/index.html" class="week">
+     <a href="week4/index.html" class="week">
 
-        <img src="images/week4.jpg" alt="Week 4">
+  <img
 
-        <h2>Week 4</h2>
+    src="week4/preview.png"
 
-      </a>
+    class="week-preview"
+
+    alt="Week 4 FaceMesh"
+
+  >
+
+  <h2>Week 4</h2>
+
+</a>
 
 
       <!-- ========================================
@@ -196,11 +217,23 @@
 
       <a href="week5/index.html" class="week">
 
-        <img src="images/week5.jpg" alt="Week 5">
+  <iframe
 
-        <h2>Week 5</h2>
+    src="week5/preview.html"
 
-      </a>
+    class="week-preview"
+
+    title="Week 5 Meme Generator Preview"
+
+    loading="lazy"
+
+    tabindex="-1">
+
+  </iframe>
+
+  <h2>Week 5</h2>
+
+</a>
 
 
       <!-- ========================================
@@ -209,24 +242,37 @@
 
       <a href="week6/index.html" class="week">
 
-        <img src="images/week6.jpg" alt="Week 6">
+  <img
 
-        <h2>Week 6</h2>
+    src="week6/preview.png"
 
-      </a>
+    class="week-preview"
 
+    alt="Week 6"
 
+  >
+
+  <h2>Week 6</h2>
+
+</a>
       <!-- ========================================
            WEEK 7
       ======================================== -->
+<a href="week7/index.html" class="week">
 
-      <a href="week7/index.html" class="week">
+  <img
 
-        <img src="images/week7.jpg" alt="Week 7">
+    src="week7/preview.png"
 
-        <h2>Week 7</h2>
+    class="week-preview"
 
-      </a>
+    alt="Week 7"
+
+  >
+
+  <h2>Week 7</h2>
+
+</a>
 
 
       <!-- ========================================
@@ -400,7 +446,9 @@
 
   </footer>
 
+<script src="https://cdn.jsdelivr.net/npm/p5@1.11.8/lib/p5.min.js"></script>
 
+<script src="flower.js"></script>
 </body>
 
 </html>
